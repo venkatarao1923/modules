@@ -1,0 +1,9 @@
+{
+  "packages": {
+    "numpy": {
+      "version": "1.26.0",
+      "url": "YOUR_GITHUB_RELEASE_LINK_HERE",
+      "deps": []
+    }
+  }
+}
