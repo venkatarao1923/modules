@@ -2,7 +2,11 @@
   "packages": {
     "numpy": {
       "version": "1.26.0",
-      "url": "YOUR_GITHUB_RELEASE_LINK_HERE",
+      "urls": {
+        "arm64-v8a": "https://github.com/venkatarao1923/modules/releases/download/num/numpy-1.26.0-cp312-cp312-android_28_arm64_v8a.whl",
+        "x86_64": "https://github.com/venkatarao1923/modules/releases/download/num/numpy-1.26.0-cp312-cp312-android_28_x86_64.whl",
+        "x86": "https://github.com/venkatarao1923/modules/releases/download/num/numpy-1.26.0-cp312-cp312-android_28_x86.whl"
+      },
       "deps": []
     }
   }
